@@ -19,6 +19,16 @@ A full-stack **personal operating system** built with **Next.js 16**, **React 19
 
 ---
 
+
+---
+
+## Screenshots
+
+| Mission Control Dashboard | Exams Command Center | Universal Search |
+| :---: | :---: | :---: |
+| ![Dashboard](https://raw.githubusercontent.com/Vanshbansal-7/vansh-os/master/public/screenshots/03_dashboard_mission_control.png) | ![Exams](https://raw.githubusercontent.com/Vanshbansal-7/vansh-os/master/public/screenshots/exams_launcher_dashboard.png) | ![Search](https://raw.githubusercontent.com/Vanshbansal-7/vansh-os/master/public/screenshots/universal_search_palette.png) |
+---
+
 ## Tech Stack
 
 | Layer | Technologies |
