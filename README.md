@@ -164,4 +164,4 @@ vansh-os/
 
 ## Author
 
-- **Vansh Bansal** — [Portfolio](https://the-backstory-portfolio.vercel.app) | [GitHub](https://github.com/Vanshbansal-7) | [LinkedIn](https://www.linkedin.com/in/vansh-bansal0210)
+- **Vansh Bansal** — [Portfolio](https://vansh-bansal.vercel.app) | [GitHub](https://github.com/Vanshbansal-7) | [LinkedIn](https://www.linkedin.com/in/vansh-bansal0210)
